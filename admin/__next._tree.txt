@@ -1,3 +1,3 @@
 :HL["/digital-heritage-ajuberru/_next/static/css/6727762a9f908505.css","style"]
 :HL["/digital-heritage-ajuberru/_next/static/css/e8a1211cef822205.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"_9zqzZkItKBN-PPxvJCdk"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"IxVMCSop6sJA_QG3DktdW"}
